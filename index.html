@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signature Verification System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>✍ Signature Verification</h1>
+  <p>Upload your signature to verify</p>
+
+  <div class="card">
+    <input type="file" id="upload" accept="image/*">
+    <button onclick="compareSignature()">Check Signature</button>
+
+    <div class="result" id="result">Result will appear here</div>
+
+    <div class="images">
+      <div>
+        <h4>Stored Signature</h4>
+        <img id="storedImg">
+      </div>
+      <div>
+        <h4>Uploaded Signature</h4>
+        <img id="uploadedImg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<canvas id="canvas1"></canvas>
+<canvas id="canvas2"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
